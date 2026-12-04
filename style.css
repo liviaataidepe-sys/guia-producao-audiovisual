@@ -32,7 +32,7 @@ a {
 
 .topo {
   min-height: 76px;
-  padding: 18px 8%;
+  padding: 18px 10%;
   display: flex;
   align-items: center;
   justify-content: space-between;
