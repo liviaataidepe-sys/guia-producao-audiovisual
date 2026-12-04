@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
@@ -30,12 +31,15 @@ a {
   text-decoration: none;
 }
 
+/* CABEÇALHO */
+
 .topo {
   min-height: 76px;
   padding: 18px 10%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   border-bottom: 1px solid var(--linha);
 }
 
@@ -64,6 +68,27 @@ nav a {
 nav a:hover {
   color: var(--azul);
 }
+
+/* BOTÃO TROCAR USUÁRIO */
+
+.botao-sair {
+  display: none;
+  width: 100%;
+  text-align: right;
+  padding: 0 0 8px;
+  border: none;
+  background: transparent;
+  color: #b8c5d8;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.botao-sair:hover {
+  color: var(--azul);
+}
+
+/* DESTAQUE INICIAL */
 
 .hero {
   min-height: 510px;
@@ -149,6 +174,8 @@ nav a:hover {
   font-size: 13px;
 }
 
+/* CONTEÚDO */
+
 .introducao,
 .conteudo-guia,
 .final-checklist,
@@ -173,6 +200,8 @@ h2 {
   max-width: 760px;
   color: var(--texto-suave);
 }
+
+/* CARDS */
 
 .cards {
   max-width: 1050px;
@@ -214,6 +243,8 @@ h2 {
   font-weight: 800;
   letter-spacing: 1px;
 }
+
+/* CHECKLIST */
 
 .conteudo-guia {
   border-top: 1px solid var(--linha);
@@ -258,6 +289,8 @@ h2 {
   cursor: pointer;
 }
 
+/* ESTRUTURA DE PASTAS */
+
 .estrutura {
   padding: 25px;
   overflow-x: auto;
@@ -268,6 +301,8 @@ h2 {
   font-size: 14px;
   line-height: 1.9;
 }
+
+/* DICAS */
 
 .dica {
   margin-top: 28px;
@@ -283,12 +318,16 @@ h2 {
   margin-bottom: 8px;
 }
 
+/* CHECKLIST FINAL */
+
 .final-checklist {
   background: var(--fundo-card);
   border: 1px solid var(--linha);
   border-radius: 12px;
   margin-bottom: 60px;
 }
+
+/* SOBRE */
 
 .sobre {
   border-top: 1px solid var(--linha);
@@ -307,6 +346,8 @@ h2 {
   font-size: 12px;
 }
 
+/* RODAPÉ */
+
 footer {
   padding: 35px 8%;
   border-top: 1px solid var(--linha);
@@ -321,57 +362,7 @@ footer p {
   font-size: 13px;
 }
 
-@media (max-width: 700px) {
-  .topo {
-    padding: 15px 6%;
-    flex-wrap: wrap;
-    gap: 15px;
-  }
-
-  nav {
-    gap: 15px;
-  }
-
-  nav a {
-    font-size: 12px;
-  }
-
-  .hero {
-    padding: 70px 7%;
-    min-height: auto;
-  }
-
-  .hero-numero {
-    display: none;
-  }
-
-  .hero h1 {
-    letter-spacing: -2px;
-  }
-
-  .cards {
-    grid-template-columns: 1fr;
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-
-  .introducao,
-  .conteudo-guia,
-  .final-checklist,
-  .sobre {
-    padding: 60px 22px;
-  }
-
-  .final-checklist {
-    margin-left: 20px;
-    margin-right: 20px;
-  }
-
-  footer {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
+/* PROGRESSO E LIMPEZA */
 
 .progresso {
   margin-top: 16px;
@@ -469,28 +460,56 @@ footer p {
   background: #3476df;
 }
 
-/* BOTÃO TROCAR USUÁRIO */
+/* AJUSTES PARA CELULAR */
 
-.botao-sair {
-  display: none;
-  position: absolute;
-  top: 80px;
-  right: 28px;
-  z-index: 10000;
-  padding: 9px 14px;
-  border: 1px solid rgba(255,255,255,0.18);
-  border-radius: 30px;
-  background: transparent;
-  color: #b8c5d8;
-  font-size: 11px;
-  letter-spacing: 1px;
-  cursor: pointer;
-  transition: 0.3s;
+@media (max-width: 700px) {
+  .topo {
+    padding: 15px 6%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 70px 7%;
+    min-height: auto;
+  }
+
+  .hero-numero {
+    display: none;
+  }
+
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .introducao,
+  .conteudo-guia,
+  .final-checklist,
+  .sobre {
+    padding: 60px 22px;
+  }
+
+  .final-checklist {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
-
-.botao-sair:hover {
-  background: rgba(77,141,247,0.12);
-  border-color: #4d8df7;
-  color: white;
-}
-
