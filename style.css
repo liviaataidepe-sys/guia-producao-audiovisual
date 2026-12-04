@@ -73,7 +73,7 @@ nav a:hover {
 
 .botao-sair {
   display: none;
-  position: fixed;
+  position: absolute;
   bottom: 20px;
   right: 20px;
   z-index: 10000;
