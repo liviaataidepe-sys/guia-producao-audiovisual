@@ -76,3 +76,28 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
 });
+
+// LOGIN DO FRAME
+
+const telaLogin = document.getElementById("tela-login");
+const campoNome = document.getElementById("nome-usuario");
+const botaoEntrar = document.getElementById("entrar");
+
+const usuarioAtual = localStorage.getItem("frame-usuario");
+
+if (usuarioAtual) {
+  telaLogin.style.display = "none";
+}
+
+botaoEntrar.addEventListener("click", function () {
+  const nome = campoNome.value.trim();
+
+  if (nome === "") {
+    alert("Digite seu nome ou apelido para entrar.");
+    return;
+  }
+
+  localStorage.setItem("frame-usuario", nome);
+  telaLogin.style.display = "none";
+  location.reload();
+});
