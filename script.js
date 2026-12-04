@@ -108,7 +108,7 @@ botaoEntrar.addEventListener("click", function () {
   location.reload();
 });
 
-// SAIR E TROCAR DE USUÁRIO
+// TROCAR USUÁRIO
 
 botaoSair.addEventListener("click", function () {
   localStorage.removeItem("frame-usuario");
