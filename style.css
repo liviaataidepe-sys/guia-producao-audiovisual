@@ -469,3 +469,24 @@ footer p {
   background: #3476df;
 }
 
+/* BOTÃO SAIR / TROCAR USUÁRIO */
+
+.botao-sair {
+  display: none;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10000;
+  padding: 10px 16px;
+  border: 1px solid #52647d;
+  border-radius: 8px;
+  background: #19263a;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.botao-sair:hover {
+  background: #3476df;
+}
