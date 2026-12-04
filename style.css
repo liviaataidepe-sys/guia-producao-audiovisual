@@ -73,19 +73,25 @@ nav a:hover {
 
 .botao-sair {
   display: none;
-  width: 100%;
-  text-align: right;
-  padding: 0 0 8px;
-  border: none;
-  background: transparent;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 10000;
+  padding: 9px 14px;
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 30px;
+  background: #19263a;
   color: #b8c5d8;
   font-size: 11px;
   letter-spacing: 1px;
   cursor: pointer;
+  transition: 0.3s;
 }
 
 .botao-sair:hover {
-  color: var(--azul);
+  background: rgba(77,141,247,0.12);
+  border-color: #4d8df7;
+  color: white;
 }
 
 /* DESTAQUE INICIAL */
