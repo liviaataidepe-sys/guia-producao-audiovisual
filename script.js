@@ -102,3 +102,12 @@ botaoEntrar.addEventListener("click", function () {
   telaLogin.style.display = "none";
   location.reload();
 });
+
+// SAIR E TROCAR DE USUÁRIO
+
+const botaoSair = document.getElementById("sair-usuario");
+
+botaoSair.addEventListener("click", function () {
+  localStorage.removeItem("frame-usuario");
+  location.reload();
+});
