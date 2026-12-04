@@ -400,3 +400,72 @@ footer p {
   color: var(--azul);
 }
 
+/* TELA DE LOGIN */
+
+#tela-login {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #101827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-caixa {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  background: #19263a;
+  padding: 45px 30px;
+  border-radius: 18px;
+  color: white;
+}
+
+.login-caixa h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  letter-spacing: 3px;
+}
+
+.login-caixa p {
+  color: #b8c5d8;
+  margin-bottom: 35px;
+}
+
+.login-caixa label {
+  display: block;
+  text-align: left;
+  margin-bottom: 10px;
+  color: #dce5f2;
+}
+
+.login-caixa input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #52647d;
+  border-radius: 8px;
+  background: #101827;
+  color: white;
+  font-size: 16px;
+  margin-bottom: 18px;
+  box-sizing: border-box;
+}
+
+.login-caixa button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4d8df7;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.login-caixa button:hover {
+  background: #3476df;
+}
+
