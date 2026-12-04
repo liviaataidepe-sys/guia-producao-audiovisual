@@ -469,24 +469,27 @@ footer p {
   background: #3476df;
 }
 
-/* BOTÃO SAIR / TROCAR USUÁRIO */
+/* BOTÃO TROCAR USUÁRIO */
 
 .botao-sair {
   display: none;
   position: fixed;
-  top: 20px;
-  right: 20px;
+  top: 24px;
+  right: 28px;
   z-index: 10000;
-  padding: 10px 16px;
-  border: 1px solid #52647d;
-  border-radius: 8px;
-  background: #19263a;
-  color: white;
-  font-size: 12px;
-  font-weight: bold;
+  padding: 9px 14px;
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 30px;
+  background: transparent;
+  color: #b8c5d8;
+  font-size: 11px;
+  letter-spacing: 1px;
   cursor: pointer;
+  transition: 0.3s;
 }
 
 .botao-sair:hover {
-  background: #3476df;
+  background: rgba(77,141,247,0.12);
+  border-color: #4d8df7;
+  color: white;
 }
