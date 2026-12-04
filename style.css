@@ -473,9 +473,9 @@ footer p {
 
 .botao-sair {
   display: none;
-  position: absolute;
+  position: fixed;
   top: 18px;
-  left: 28px;
+  right: 28px;
   z-index: 10000;
   padding: 9px 14px;
   border: 1px solid rgba(255,255,255,0.18);
