@@ -86,8 +86,13 @@ const botaoEntrar = document.getElementById("entrar");
 
 const usuarioAtual = localStorage.getItem("frame-usuario");
 
+const botaoSair = document.getElementById("sair-usuario");
+
 if (usuarioAtual) {
   telaLogin.style.display = "none";
+  botaoSair.style.display = "block";
+} else {
+  botaoSair.style.display = "none";
 }
 
 botaoEntrar.addEventListener("click", function () {
@@ -104,8 +109,6 @@ botaoEntrar.addEventListener("click", function () {
 });
 
 // SAIR E TROCAR DE USUÁRIO
-
-const botaoSair = document.getElementById("sair-usuario");
 
 botaoSair.addEventListener("click", function () {
   localStorage.removeItem("frame-usuario");
