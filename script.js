@@ -7,7 +7,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const secao = lista.closest("section");
     const identificador = secao.id || "lista-" + indiceLista;
-    const chave = "frame-checklist-" + identificador;
+    const usuario = localStorage.getItem("frame-usuario") || "visitante";
+    const chave = "frame-checklist-" + usuario + "-" + identificador;
 
     const tarefas = lista.querySelectorAll('input[type="checkbox"]');
 
